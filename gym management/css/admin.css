@@ -1,6 +1,4 @@
-
 /* admin.css - Stylish Animated Version */
-
 body {
   font-family: "Poppins", sans-serif;
   background: linear-gradient(135deg, #f0f4ff, #e5f2ff);
@@ -9,12 +7,10 @@ body {
   color: #333;
   animation: fadeIn 0.8s ease;
 }
-
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(20px); }
   to { opacity: 1; transform: translateY(0); }
 }
-
 .admin-container {
   max-width: 1000px;
   margin: 40px auto;
@@ -24,33 +20,28 @@ body {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
   animation: scaleIn 0.5s ease;
 }
-
 @keyframes scaleIn {
   from { transform: scale(0.95); opacity: 0; }
   to { transform: scale(1); opacity: 1; }
 }
-
 h1 {
   text-align: center;
   margin-bottom: 40px;
   color: #2a2a72;
   font-size: 2.2em;
 }
-
 section {
   margin-bottom: 40px;
   padding-top: 30px;
   border-top: 2px dashed #ddd;
   animation: fadeIn 1s ease;
 }
-
 section h2 {
   font-size: 1.5em;
   margin-bottom: 20px;
   color: #444;
   position: relative;
 }
-
 section h2::after {
   content: "";
   display: block;
@@ -60,7 +51,6 @@ section h2::after {
   margin-top: 8px;
   border-radius: 10px;
 }
-
 input, select, textarea {
   width: 100%;
   padding: 12px 14px;
@@ -71,19 +61,16 @@ input, select, textarea {
   font-size: 15px;
   transition: all 0.3s ease;
 }
-
 input:focus, select:focus, textarea:focus {
   border-color: #2a2a72;
   background: #fff;
   box-shadow: 0 0 5px rgba(42, 42, 114, 0.3);
   outline: none;
 }
-
 textarea {
   resize: vertical;
   min-height: 100px;
 }
-
 button {
   background: #2a2a72;
   color: white;
@@ -95,36 +82,29 @@ button {
   transition: all 0.3s ease;
   box-shadow: 0 4px 14px rgba(42, 42, 114, 0.2);
 }
-
 button:hover {
   background: #1f1f59;
   transform: translateY(-2px);
 }
-
 button:active {
   transform: scale(0.98);
 }
-
 #statusMsg {
   text-align: center;
   margin-top: 20px;
   font-weight: 600;
   color: green;
 }
-
 #memberInfo button {
   margin-right: 10px;
 }
-
 @media (max-width: 768px) {
   .admin-container {
     padding: 20px;
   }
-
   input, select, textarea, button {
     font-size: 16px;
   }
-
   section h2 {
     font-size: 18px;
   }
