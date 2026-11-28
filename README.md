@@ -1,14 +1,11 @@
-Gym Management System
-An all-in-one fitness club platform that replaces paper logs and spreadsheets with a fast, cloud-synced dashboard for gym owners, trainers, and members.
+Gym Management System | HTML, CSS, JavaScript, Firebase
 
-Why it matters: Cuts administrative overhead by centralizing member data, billing, and nutrition coaching in one place.
+Engineered a cloud-synced fitness club dashboard that replaces manual spreadsheets with a centralized platform for gym owners, trainers, and members.
 
-Core Capabilities:
+Member Onboarding & Profiles: Streamlined registration, profile management, and active membership tracking.
 
-Smart Member Portal: Instant onboarding, profile management, and active plan tracking.
+Automated Billing: Built real-time payment logs and automated renewal alerts to prevent subscription lapses.
 
-Seamless Billing: Clear payment logs with automated renewal alerts so no subscription slips through the cracks.
+Nutrition Coaching: Enabled trainers to assign custom meal and macro plans directly to member dashboards.
 
-Custom Diet Plans: Tailored meal and macro plans delivered straight to the member's dashboard.
-
-Built With: HTML, CSS, JavaScript, and Firebase for real-time database syncing and secure cloud authentication.
+Architecture: Powered by Firebase for real-time database syncing and secure role-based authentication.
