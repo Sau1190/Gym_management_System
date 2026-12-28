@@ -11,7 +11,6 @@ import {
 
 
 // ✅ Check if user is authenticated
-
 onAuthStateChanged(auth, (user) => {
   if (!user) {
     window.location.href = "/gym management/index.html"; // Or login page
@@ -20,8 +19,6 @@ onAuthStateChanged(auth, (user) => {
 
 
 // ✅ Logout function
-
-
 window.logout = function () {
   signOut(auth)
     .then(() => {
@@ -34,7 +31,6 @@ window.logout = function () {
 
 
 // ✅ Search by member email
-
 window.searchMember = function () {
   const email = document.getElementById("searchBox").value.trim();
   const membersRef = ref(database, "members");
